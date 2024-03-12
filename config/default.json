@@ -1,4 +1,5 @@
 {
   "port": "3100",
-  "mongodbUrl": "mongodb://127.0.0.1:27017/digizone"
+  "mongodbUrl": "mongodb://127.0.0.1:27017/digizone",
+  "adminSecrectToken": "admin@123"
 }
